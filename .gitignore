@@ -1,0 +1,17 @@
+# Neo4j & Docker
+data/
+logs/
+plugins/
+*.dump
+*.db
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.log
+
+# Environment variables
+.env

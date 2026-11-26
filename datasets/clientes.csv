@@ -1,0 +1,9 @@
+cliente_id,cpf,nome,email,telefone,data_cadastro,status
+CLI-001,111.222.333-01,Alice Silva,alice.silva@exemplo.com.br,+5511988880001,2023-01-15,ATIVO
+CLI-002,222.333.444-02,Bernardo Santos,bernardo.santos@exemplo.com.br,+5511988880002,2023-02-10,ATIVO
+CLI-003,333.444.555-03,Carolina Mendes,carolina.mendes@exemplo.com.br,+5521977770003,2023-03-05,ATIVO
+CLI-004,444.555.666-04,Daniel Oliveira,daniel.oliveira@tempmail.org,+5511966669999,2023-08-20,SUSPEITO
+CLI-005,555.666.777-05,Eduardo Lima,eduardo.lima@tempmail.org,+5511966669999,2023-08-22,SUSPEITO
+CLI-006,666.777.888-06,Fabiana Rocha,fabiana.rocha@tempmail.org,+5511966669999,2023-08-23,SUSPEITO
+CLI-007,777.888.999-07,Gabriel Souza,gabriel.souza@exemplo.com.br,+5531988880007,2023-05-12,ATIVO
+CLI-008,888.999.000-08,Helena Castro,helena.castro@tempmail.org,+5541999990008,2023-09-01,SUSPEITO
