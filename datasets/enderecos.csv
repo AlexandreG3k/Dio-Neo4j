@@ -1,9 +1,9 @@
-endereco_id,cliente_id,logradouro,numero,bairro,cidade,estado,cep
-END-101,CLI-001,Avenida Paulista,1000,Bela Vista,Sao Paulo,SP,01310-100
-END-102,CLI-002,Rua Oscar Freire,500,Cerqueira Cesar,Sao Paulo,SP,01426-001
-END-103,CLI-003,Avenida Atlantica,1500,Copacabana,Rio de Janeiro,RJ,22070-000
-END-303,CLI-004,Rua das Camelias,42,Jardim das Flores,Osasco,SP,06000-000
-END-303,CLI-005,Rua das Camelias,42,Jardim das Flores,Osasco,SP,06000-000
-END-303,CLI-006,Rua das Camelias,42,Jardim das Flores,Osasco,SP,06000-000
-END-107,CLI-007,Rua da Bahia,200,Centro,Belo Horizonte,MG,30160-010
-END-108,CLI-008,Rua das Camelias,42,Jardim das Flores,Osasco,SP,06000-000
+endereco_id,cliente_id,logradouro,numero,cidade,estado
+END-101,CLI-001,Avenida Paulista,1000,Sao Paulo,SP
+END-102,CLI-002,Rua Oscar Freire,500,Sao Paulo,SP
+END-103,CLI-003,Avenida Atlantica,1500,Rio de Janeiro,RJ
+END-303,CLI-004,Rua das Camelias,42,Osasco,SP
+END-303,CLI-005,Rua das Camelias,42,Osasco,SP
+END-303,CLI-006,Rua das Camelias,42,Osasco,SP
+END-107,CLI-007,Rua da Bahia,200,Belo Horizonte,MG
+END-303,CLI-008,Rua das Camelias,42,Osasco,SP
