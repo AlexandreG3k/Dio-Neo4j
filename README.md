@@ -138,16 +138,3 @@ ORDER BY total_enviado DESC;
 3. **Números tratados como texto no `LOAD CSV`:**
    - **Problema:** Valores do CSV vêm como texto por padrão e quebram somas com `sum()`.
    - **Solução:** Converter explicitamente com `toFloat(row.valor)` e `toInteger(row.numero)`.
-
----
-
-## 📤 7. Publicando no GitHub
-
-```bash
-git init
-git add .
-git commit -m "feat: projeto neo4j deteccao de fraude"
-git branch -M main
-git remote add origin https://github.com/AlexandreG3k/Dio-Neo4j.git
-git push -u origin main
-```
